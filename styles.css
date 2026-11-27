@@ -1,6 +1,6 @@
 /* ===== Tokens ===== */
 :root{
-  --bg: #fff3fc;
+  --bg: #fffaee;
   --bg-elevated: #F2F5F9;
   --bg-elevated-2: #E8EEF5;
   --text: #4A7AB5;
@@ -212,6 +212,8 @@ h1,h2,h3{
   transition: transform 0.5s ease, filter 0.5s ease;
 }
 .tile:hover .tile-media img{ transform: scale(1.035); filter: brightness(0.95); }
+
+/*
 .play-icon{
   position:absolute; inset:0;
   display:flex; align-items:center; justify-content:center;
@@ -227,6 +229,9 @@ h1,h2,h3{
   margin-left: 3px;
 }
 .tile:hover .play-icon::before{ border-color: transparent transparent transparent var(--text-strong); }
+*/
+
+.play-icon{ display: none; }
 
 .tile-caption{
   display:flex;
