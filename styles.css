@@ -256,6 +256,9 @@ h1,h2,h3{
   white-space: nowrap;
 }
 
+.category.square .tile-media{ aspect-ratio: 1 / 1; }
+.category.square .grid{ grid-template-columns: repeat(3, 1fr); }
+
 /* ===== About ===== */
 .about{
   display:grid;
