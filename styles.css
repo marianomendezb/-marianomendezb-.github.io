@@ -442,9 +442,6 @@ h1,h2,h3{
   height: 450px;
   border: 0;
 }
-/* Alturas de Bandcamp según el formato */
-.project-audio.bc-slim iframe{ height: 120px; }   /* tira horizontal con portada chica */
-.project-audio.bc-tall iframe{ height: 470px; }   /* con lista de temas y portada grande */
 
 .project-info{
   padding-top: clamp(4px, 1vw, 12px);
